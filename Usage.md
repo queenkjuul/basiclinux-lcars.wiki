@@ -1,6 +1,6 @@
 ## Xvesa
 
-Running `startx` from the LiveCD will run a script asking for your X config parameters. `jwm` and `icewm` are installed by default. Only PS/2 and Serial (COM1/COM2) mice are supported by default.
+Running `startx` from the LiveCD will run a script asking for your X config parameters. `jwm` and `icewm` are installed by default. Only PS/2 and Serial (COM1/COM2) mice are supported by default, but USB mice can be enabled by passing `usbhid` on the kernel command line.
 
 After installing to the HDD, `startx` will automatically save your X configuration choices in `/etc/Xconfig`. If you need to adjust your configuration, edit that file; you can also delete the file entirely and re-run `startx` to generate a new config. Running `NOSAVEX=true startx` will run the script without saving your chosen config, even on an HDD installation.
 
@@ -17,6 +17,8 @@ On a hard drive installation, you could then copy only the patterns you want to 
 ## glibc2 and Opera
 
 BasicLinux documentation indicates that Opera 8 will work with BasicLinux, if you first install the glibc2 packages from Slackware 9. The two library packages are in `LiveCD/extras/slackware-9.0`.
+
+Note that as of Beta 1 Revision 4, Opera is fully untested, and may not be compatible.
 
 Opera 8.54 has been found! A mirror of all of the Opera Linux builds for versions 7-9 that I found is included in the repo in `/contrib/opera` and 8.54 is included on the LiveCD at `LiveCD/extra/opera8.tbz`
 
