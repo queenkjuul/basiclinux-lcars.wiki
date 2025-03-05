@@ -34,7 +34,7 @@ JDK 1.1.7 is included in `/usr/local/java` and the `java` binary is included in 
 
 *This should be "backported" into a BL3 .tgz package eventually, see [#24](https://github.com/queenkjuul/basiclinux-lcars/issues/24)*
 
-## Samba/smbclient/smbfs
+## Samba
 
 The default `smb.conf` is set to share the entire root filesystem, unprotected, to any guest user with no password. Utterly insecure, but in line with the BasicLinux principle of being DOS-like and offering maximal "rescue disc" potential. This share is accessible from `\\BasicLinux\baslin` or `\\<IP ADDRESS>\baslin`
 
@@ -43,7 +43,9 @@ Unfortunately, the version of Samba shipped with BasicLinux is very old (2.0.3) 
 On the plus side, `smbclient` works fine for an FTP-like SMB interface. Connecting to [RetroNAS](https://github.com/retronas/retronas) (Samba 4.17) from BasicLinux succeeds, but is limited to the older `smbfs` 2GB file limits.
 
     smbclient \\\\<IP ADDRESS>\\<SHARE> -U <USER>
+
 or
+
     smbclient \\\\<HOSTNAME>\\<SHARE> -U <USER>
 
 Even better, `smbmount` works to mount SMB shares as Linux filesystems. The `mount -t smbfs` syntax is mysteriously broken, but the following works:
