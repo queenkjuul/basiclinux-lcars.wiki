@@ -62,3 +62,5 @@ I have to install the `nls_cp437` codepage (and smbfs) first:
 
     modprobe nls_cp437
     modprobe smbfs
+
+This is how I find BasicLinux-LCARS to be most useful: I can mount my RetroNAS instance, and `dd` a complete vintage HDD over LAN. Slow, but so far very reliable.
