@@ -30,13 +30,17 @@ See the BasicLinux documentation on-disc (`LiveCD/docs`) for more info.
 
 ## Java
 
-The ancient JDK 1.1.7 for Solaris (including/compatible with JRE 1.1), ported by the [Blackdown `java-linux` porting team](https://home.cs.colorado.edu/~main/java/) was provided in the original Slackware 4.0 contrib repo. The package kinda works as-is, but it includes "helpful" wrapper scripts which attempt to automatically set the `JAVA_HOME`, `CLASSPATH`, and `LD_LIBRARY_PATH` variables appropriately. 
+The ancient JDK 1.1.7 for Solaris (including/compatible with JRE 1.1), ported by the [Blackdown `java-linux` porting team](https://home.cs.colorado.edu/~main/java/) was provided in the original Slackware 4.0 contrib repo. The package kinda works as-is, but it includes "helpful" wrapper scripts which attempt to automatically set the `JAVA_HOME`, `CLASSPATH`, and `LD_LIBRARY_PATH` variables appropriately. They manage OK for `CLASSPATH`, but not so much for the others.
 
 The problem is, these scripts don't work with some Busybox builtins, like `basename` and `dirname`. Even when I install the Slack 4 versions of shell utilities, it doesn't fully work.
 
-Rather than modify the scripts, I am replacing them with my own, and simply hard-coding the proper values for BasicLinux.
+I've modified the scripts to work well with BasicLinux. I've also added a manfile (run `man java` for info), and two examples: 
 
-My package will live on the liveCD in `/packages/contrib` while the unmodified original distribution will live at `/contrib` in the repo. It should work on BasicLinux 3 floppy-based installs as well.
+`hellorld` which is a simple [verbose] hello world program to verify Java runs (source in /usr/local/java/examples/Hellorld.java)
+
+`javademo` which is an X11 demo app pulled from the upstream JDK 1.1 package
+
+My package will live on the liveCD in `/packages/contrib/jdk117.tgz` while the unmodified original distribution will live at `/contrib/java/original` in the repo. My package should work on BasicLinux 3 floppy-based installs as well.
 
 ## Samba
 
