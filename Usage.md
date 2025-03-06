@@ -30,9 +30,13 @@ See the BasicLinux documentation on-disc (`LiveCD/docs`) for more info.
 
 ## Java
 
-JDK 1.1.7 is included in `/usr/local/java` and the `java` binary is included in the PATH. This JDK distribution (originating from Slackware 4.0) includes custom wrapper scripts which are not compatible with BusyBox. I have not 'backported' the fixes (commenting out offending lines) to the actual `java-1.1.7.tar.gz` package included on-disc, so be warned, using that package directly will not work. You may (or probably not) have luck using the included Bash in place of the stock BusyBox shell, or if you've installed to HDD, installing more of the Slackware base system. It's probably better just to inspect the provided [`rootfs/usr/local/java/bin/java`](rootfs/usr/local/java/bin/java) and [`/usr/local/java/bin/checkVersions`](rootfs/usr/local/java/bin/checkVersions) files and apply the changes on a new install.
+The ancient JDK 1.1.7 for Solaris (including/compatible with JRE 1.1), ported by the [Blackdown `java-linux` porting team](https://home.cs.colorado.edu/~main/java/) was provided in the original Slackware 4.0 contrib repo. The package kinda works as-is, but it includes "helpful" wrapper scripts which attempt to automatically set the `JAVA_HOME`, `CLASSPATH`, and `LD_LIBRARY_PATH` variables appropriately. 
 
-*This should be "backported" into a BL3 .tgz package eventually, see [#24](https://github.com/queenkjuul/basiclinux-lcars/issues/24)*
+The problem is, these scripts don't work with some Busybox builtins, like `basename` and `dirname`. Even when I install the Slack 4 versions of shell utilities, it doesn't fully work.
+
+Rather than modify the scripts, I am replacing them with my own, and simply hard-coding the proper values for BasicLinux.
+
+My package will live on the liveCD in `/packages/contrib` while the unmodified original distribution will live at `/contrib` in the repo. It should work on BasicLinux 3 floppy-based installs as well.
 
 ## Samba
 
