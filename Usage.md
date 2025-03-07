@@ -2,6 +2,8 @@
 
 Running `startx` from the LiveCD will run a script asking for your X config parameters. `jwm` and `icewm` are installed by default. Only PS/2 and Serial (COM1/COM2) mice are supported by default, but USB mice can be enabled by passing `usbhid` on the kernel command line.
 
+Any additional options passed to `startx` will in turn be passed to `Xvesa`. For example, you could override the screen mode with `startx -mode 0x011A` (run `Xvesa -listmodes` to get a list of supported settings). Note the script will still prompt for a resolution/depth, but if you provide `-mode`, any resolution you specify will be ignored.
+
 After installing to the HDD, `startx` will automatically save your X configuration choices in `/etc/Xconfig`. If you need to adjust your configuration, edit that file; you can also delete the file entirely and re-run `startx` to generate a new config. Running `NOSAVEX=true startx` will run the script without saving your chosen config, even on an HDD installation.
 
 ## Gimp
