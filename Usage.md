@@ -6,6 +6,8 @@ Any additional options passed to `startx` will in turn be passed to `Xvesa`. For
 
 After installing to the HDD, `startx` will automatically save your X configuration choices in `/etc/Xconfig`. If you need to adjust your configuration, edit that file; you can also delete the file entirely and re-run `startx` to generate a new config. Running `NOSAVEX=true startx` will run the script without saving your chosen config, even on an HDD installation.
 
+When prompted for a window manager, you can specify any command you want - for example, `startkde` or `gnome-session` (the script does not list all installed window managers)
+
 ## Gimp
 
 Gimp wants to load all of its Pattern files into RAM at startup. The version of Gimp shipped with BasicLinux includes 10MB of pattern files. Thus, no system with less than 12MB of RAM stands a chance of running Gimp out of the box.
