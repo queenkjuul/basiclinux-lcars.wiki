@@ -1,3 +1,7 @@
+## Virtual Terminals
+
+There are 3 virtual terminals (fewer than most distros, to save memory). You can cycle between them with L_ALT + LEFT/RIGHT keys.
+
 ## Xvesa
 
 Running `startx` from the LiveCD will run a script asking for your X config parameters. `jwm` and `icewm` are installed by default. Only PS/2 and Serial (COM1/COM2) mice are supported by default, but USB mice can be enabled by passing `usbhid` on the kernel command line.
