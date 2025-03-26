@@ -24,17 +24,11 @@ On a hard drive installation, you could then copy only the patterns you want to 
 
 ## glibc2 and Opera
 
-BasicLinux documentation indicates that Opera 8 will work with BasicLinux, if you first install the glibc2 packages from Slackware 9. The two library packages are in `LiveCD/extras/slackware-9.0`.
+As of v3.5.1 Beta 1 Rev 6, BL-LCARS includes glibc-2.3.1 and Opera 8.54. Opera 9.64 can be downloaded from this the BL-LCARS GitHub repo (see `/contrib`). There is no need to install any additional libraries. If you want to install them on a stock BasicLinux system, install the following packages from the LiveCD:
 
-Note that as of Beta 1 Revision 4, Opera is fully untested, and may not be compatible.
-
-Opera 8.54 has been found! A mirror of all of the Opera Linux builds for versions 7-9 that I found is included in the repo in `/contrib/opera` and 8.54 is included on the LiveCD at `LiveCD/extra/opera8.tbz`
-
-~~Unfortunately, I have been unable to locate a copy of Opera 8 for Linux. I have included Opera 7.54 instead. It is not yet tested.~~
-
-~~If you find Opera 8 for Linux, statically linked for Qt (opera-8.xx-YYYYMMDD-static-qt-i386.tar.gz) please open an Issue and let me know.~~
-
-See the BasicLinux documentation on-disc (`LiveCD/docs`) for more info.
+- glibc-2.3.1.tgz
+- misc-libs.tgz
+- opera-85.tgz
 
 ## Java
 
