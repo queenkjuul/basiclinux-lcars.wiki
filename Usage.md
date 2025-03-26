@@ -12,6 +12,14 @@ After installing to the HDD, `startx` will automatically save your X configurati
 
 When prompted for a window manager, you can specify any command you want - for example, `startkde` or `gnome-session` (the script does not list all installed window managers)
 
+## DOOM
+
+Just run `doom` (or `doom -h` to see options). Runs best from the console (without X) but will automatically run the X version if X is running. You can specify dimensions with `doom -width X -height Y`. It's DOOM, you can technically play it on a 386, but you probably don't actually want to. If you set up sound drivers, the game should auto-detect them for both effects and music. See the BasicLinux documentation, but for an example Sound Blaster setup:
+
+    modprobe sb io=0x220 irq=5 dma=1 dma16=5 mpu_io=0x330
+
+Note that the game will not run in 8MB of RAM if you enable sound and music.
+
 ## Gimp
 
 Gimp wants to load all of its Pattern files into RAM at startup. The version of Gimp shipped with BasicLinux includes 10MB of pattern files. Thus, no system with less than 12MB of RAM stands a chance of running Gimp out of the box.
