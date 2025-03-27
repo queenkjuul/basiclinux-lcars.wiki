@@ -16,9 +16,10 @@ When prompted for a window manager, you can specify any command you want - for e
 
 Just run `doom` (or `doom -h` to see options). Runs best from the console (without X) but will automatically run the X version if X is running. You can specify dimensions with `doom -width X -height Y`. It's DOOM, you can technically play it on a 386, but you probably don't actually want to. If you set up sound drivers, the game should auto-detect them for both effects and music. See the BasicLinux documentation, but for an example Sound Blaster setup:
 
+    modprobe opl3 io=0x388
     modprobe sb io=0x220 irq=5 dma=1 dma16=5 mpu_io=0x330
 
-Note that the game will not run in 8MB of RAM if you enable sound and music.
+Note that the game will not run in 8MB of RAM if you enable sound and music. You may need to run `aumix` to set the synth volume before you will hear music.
 
 ## Gimp
 
