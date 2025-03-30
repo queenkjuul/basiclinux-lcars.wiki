@@ -1,6 +1,6 @@
 Welcome to the basiclinux-lcars wiki!
 
-[~~basiclinux-lcars.com~~ (coming soon)](http://basiclinux-lcars.com)
+[~basiclinux-lcars.com~ (coming soon)](http://basiclinux-lcars.com)
 
 [github repo](https://github.com/queenkjuul/basiclinux-lcars.com)
 
