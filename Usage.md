@@ -79,3 +79,7 @@ I have to install the `nls_cp437` codepage (and smbfs) first:
     modprobe smbfs
 
 This is how I find BasicLinux-LCARS to be most useful: I can mount my RetroNAS instance, and `dd` a complete vintage HDD over LAN. Slow, but so far very reliable.
+
+## netatalk
+
+The kernel is built with appletalk support, and netatalk is shipped. An example config is in /etc/rc.d, but is not activated by default.
