@@ -1,5 +1,11 @@
 Welcome to the basiclinux-lcars wiki!
 
+[~~basiclinux-lcars.com~~ (coming soon)](http://basiclinux-lcars.com)
+
+[github repo](https://github.com/queenkjuul/basiclinux-lcars.com)
+
+[http wiki mirror](http://wiki.basiclinux-lcars.com)
+
 BasicLinux-LCARS is a Linux LiveCD based on [BasicLinux 3.5](https://distro.ibiblio.org/baslinux) and designed to boot on 386-class systems with as little as 3MB of RAM.
 
 ## BasicLinux
