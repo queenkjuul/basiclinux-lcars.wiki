@@ -23,3 +23,9 @@ Versions 3.5.1-beta1rev1 to 3.5.1-beta1rev6 are based directly on BasicLinux 3.5
 ### v4.0.0
 
 Versions 4.0.0 and up (including all beta-tagged versions) are still loosely based on BasicLinux 3.5, but with a new kernel, upgraded GCC, and some other updated utilities.
+
+## About the Wiki
+
+[this is a shameless plug]
+
+The Wiki uses [jinji](https://github.com/queenkjuul/jinji), my customized GitHub-compatible Markdown wiki engine specifically designed to work well with very old browsers. Using the simplest (minimally secure) login method, you can log in even from text-mode Links and edit pages. It works quite well with most old IE versions, is mostly usable in old Netscape versions, and has some nice features in anything newer than IE11. It can be configured to sync with a GitHub wiki, thus letting me mirror [the main GitHub wiki](https://github.com/queenkjuul/basiclinux-lcars/wiki) automatically, and I am able to edit it from either location. It will sync every 30 seconds, so as long as you don't edit it in *both* places within the same 30 seconds, the mirrors should work just groovy (you can set a custom timeout for the sync, but I just choose one or the other to be the source of truth). It also powers my "retro computing logbook" of sorts, http://wiki.queenkjuul.xyz, where I keep notes on project details I don't want to lose, and upload copies of rare files.
