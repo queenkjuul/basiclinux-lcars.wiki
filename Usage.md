@@ -33,10 +33,22 @@ On a hard drive installation, you could then copy only the patterns you want to 
 
 ## glibc2 and Opera
 
-As of v3.5.1 Beta 1 Rev 6, BL-LCARS includes glibc-2.3.1 and Opera 8.54. Opera 9.64 can be downloaded from this the BL-LCARS GitHub repo (see `/contrib`). There is no need to install any additional libraries. If you want to install them on a stock BasicLinux system, install the following packages from the LiveCD:
+As of v3.5.1 Beta 1 Rev 6, BL-LCARS includes glibc-2.3.1 and Opera 8.54. Opera 9.64 can be downloaded from  the BL-LCARS GitHub repo (see `/contrib`). There is no need to install any additional libraries.
 
-- glibc-2.3.1.tgz
-- misc-libs.tgz
+Note that the original BL3 instructions for installing Opera involve installing the `misc-lib` package. This package breaks compatibility with some Slackware packages, notably ImageMagick.
+
+To install all of the relevant Slackware libraries, you need:
+
+- glibc231.tgz
+- libgr.tgz
+- xlib.tgz
+- x-libs.tgz
+- opera-85.tgz
+
+The original BL3 packaging (whcih breaks some Slackware packages) needs only these files:
+
+- glibc231.tgz
+- misc-lib.tgz
 - opera-85.tgz
 
 ## Java
