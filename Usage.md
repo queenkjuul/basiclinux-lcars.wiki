@@ -85,10 +85,12 @@ Even better, `smbmount` works to mount SMB shares as Linux filesystems. The `mou
     <prompt for password>
     mount <MOUNTPOINT>
 
-I have to install the `nls_cp437` codepage (and smbfs) first:
+I have to install the `nls_cp437` codepage\* and smbfs first:
 
     modprobe nls_cp437
     modprobe smbfs
+
+\*nls_cp437 is built into the V4 kernel. This is the US codepage, you may need to install a different one
 
 This is how I find BasicLinux-LCARS to be most useful: I can mount my RetroNAS instance, and `dd` a complete vintage HDD over LAN. Slow, but so far very reliable.
 
