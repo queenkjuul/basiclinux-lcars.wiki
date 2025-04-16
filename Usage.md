@@ -21,6 +21,10 @@ Just run `doom` (or `doom -h` to see options). Runs best from the console (witho
 
 Note that the game will not run in 8MB of RAM if you enable sound and music. You may need to run `aumix` to set the synth volume before you will hear music.
 
+### `ogdoom`
+
+Also included is a particularly ancient version of DOOM, `linuxxdoom-1.10`. It exclusively runs in 256-color mode, which sadly, Xvesa does not support. So this will not function in the LiveCD mode, though on a hard drive installation, a proper XFree86 server can be installed from the CD repo.
+
 ## Gimp
 
 Gimp wants to load all of its Pattern files into RAM at startup. The version of Gimp shipped with BasicLinux includes 10MB of pattern files. Thus, no system with less than 12MB of RAM stands a chance of running Gimp out of the box.
