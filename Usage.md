@@ -49,7 +49,7 @@ To install all of the relevant Slackware libraries, you need:
 - x-libs.tgz
 - opera-85.tgz
 
-The original BL3 packaging (whcih breaks some Slackware packages) needs only these files:
+The original BL3 packaging (which breaks some Slackware packages) needs only these files:
 
 - glibc231.tgz
 - misc-lib.tgz
